@@ -1,0 +1,21 @@
+KOG V1.0.2 – Merchant / Preparation / Upgrade Balance Patch
+
+Main changes in this patch:
+1. Advanced flow after victory now always returns to Merchant Hub.
+2. Merchant Hub still appears even when no special upgrade merchant is available:
+   - Upgrade option stays visible but disabled/greyed out.
+   - Merchant NPC says: "Hôm nay không có hàng đặc biệt..."
+3. Preparation sidebar layout adjusted so all buttons are visible.
+4. Return button from Preparation back to Merchant Hub is available in Advanced mode.
+5. Guardian pawn board marker changed from circular aura to a golden holy shield/cross.
+6. Upgrade balance changes:
+   - Guardian: 65
+   - Trample: 60
+   - Warhorse (knight_extra): 75, shared 2 activations per battle for player knights
+   - Armor: 90
+   - Pierce: 65
+   - Snipe: 85, 2 uses per bishop per battle
+   - Exchange (short_queen): 50
+   - Swap: 60, 2 uses per queen, 2-turn allied-side cooldown between uses
+   - Omnipotent Queen (queen_knight): 60
+7. Purchase undo for current preparation round remains available.
